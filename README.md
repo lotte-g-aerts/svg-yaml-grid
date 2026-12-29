@@ -1,0 +1,1 @@
+Scans a directory glob of SVG icon manifests and YAML overlays, printing a markdown summary table with a -n dry-run option.
